@@ -1,7 +1,7 @@
 ### Hi there 👋
 
 - 🎓 I'm a **Ph.D. in Geography** from Northern Illinois University
-- 🗺️ **GIS Specialist** at [Temple University Libraries](https://library.temple.edu/)
+- 🗺️ **GIS Specialist** at [Temple University Libraries](https://library.temple.edu/people/felipe-valdez)
 - 🌍 Former **Associate Professor** at Pontificia Universidad Católica del Ecuador
 - 🔬 My research focuses on **Urban Geography**, **Spatial Analysis**, **Housing Markets**, and **Community-Engaged GIS**
 - 📫 **How to reach me:** [geo@felipevaldez.com](mailto:geo@felipevaldez.com)
@@ -10,7 +10,7 @@
 
 ### 🎓 Education
 - **Ph.D. Geography** - Northern Illinois University (2024)
-  - *Dissertation: Housing Prices, Residential Preferences and Segregation: Unraveling Spatial Dynamics in Quito, Ecuador*
+  - [*Dissertation: Housing Prices, Residential Preferences and Segregation: Unraveling Spatial Dynamics in Quito, Ecuador*](https://huskiecommons.lib.niu.edu/allgraduate-thesesdissertations/7936/)
 - **M.A. Geography of Developing Countries** - Université Paris 1 Panthéon-Sorbonne, France (2012)
 - **M.A. Regional Development and Planning** - Pontificia Universidad Católica del Ecuador (2011)
 - **B.A. Geography** - Pontificia Universidad Católica del Ecuador (2008)
