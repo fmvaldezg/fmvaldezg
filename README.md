@@ -51,4 +51,4 @@
 
 ---
 
-📄 Full CV and publications at [felipevaldez.com](https://felipevaldez.com). Open to collaborations on research, teaching, training and open-data projects in Ecuador and Latin America.
+📄 Full CV and publications at [felipevaldez.com](https://felipevaldez.com). Open to collaborations on research, teaching, training and open-data projects in Ecuador, Latin America and the US.
